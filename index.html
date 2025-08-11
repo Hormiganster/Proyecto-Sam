@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="style.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <!--Metadatos personalizados-->
+    <meta name="author" content="Samantha">
+    <meta name="description" content="Portafolio de Diseño gráfico"> 
+    <meta name="keywords" content="Ilustracion, Página WEB, CSS, etc.">
+    <title>Samantha | Diseñadora Gráfica</title>
+    <!--Google FONTS-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+AU+QLD:wght@100..400&display=swap" rel="stylesheet">
+</head>
+<body>
+<!--Barra de navegacion-->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <!--Boton que despliega el menú-->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-toggler" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <!--Imagen de inicio de pagina-->
+    <div class="collapse navbar-collapse justify-content-center" id="navbar-toggler">
+      <a class="navbar-brand mx-auto" href="#">
+        <img src="imagenes/1775543.svg" width="50" alt="Logo">
+      </a>
+      <!--Texto del menú de barra-->
+      <ul class="navbar-nav d-flex justify-content-center align-items-center w-100">
+        <li class="nav-item">
+          <a class="nav-link active text-center" aria-current="page" href="#">Sobre mí</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-center" href="#">Testimonio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-center" href="#">Contactos</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--Seccion hero (principal)-->
+<section class="hero align-items-stretch">
+    <!--Parte superior de la seccion Hero-->
+    <div class="hero-principal d-flex flex-column justify-content-center align-items-center text-center">
+        <img class="hero-imagen-perfil rounded-circle" src="imagenes/Sam.jpg" alt="Samantha Alonso Flores">
+        <h1>Hola soy Samantha Alonso Flores</h1>
+        <h2>Diseñadora gráfica y estudiante universitaria de UAM Azcapotzalco</h2>
+    </div>
+    <!--Parte inferior de la seccion Hero-->
+    <div class="hero-inferior d-flex justify-content-center">
+        <img class="hero-inferior-imagen img-fluid" src="imagenes/hero-inferior.jpg" alt="Bellas artes">
+    </div>
+    <!--Sección sobre mi-->
+    <section id="sobre-mi" class="sobre-mi seccion-oscura text-center">
+        <div class="contenedor">
+            <h2 class="seccion-titulo">¿Quién es Samantha Alonso Flores?</h2>
+            <p class="seccion-texto">"Soy Sam, diseñadora, fotógrafa y escritora. Mi trabajo explora las emociones y las historias que se esconden en lo cotidiano, capturando momentos y texturas que conectan con el espectador. Encuentro inspiración en el cine, la ciudad y las experiencias humanas que nos transforman."</p>
+        </div>
+    </section>
+</section>
+<!--Sección de experiencia-->
+<section class="experiencia seccion-clara">
+    <div class="container text-center">
+        <div class="row justify-content-center">
+            <!--columna Diseño Grafico-->
+            <div class="columna col-12 col-md-4 mb-4">
+                <i class="bi bi-camera2"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-camera2" viewBox="0 0 16 16">
+                  <path d="M5 8c0-1.657 2.343-3 4-3V4a4 4 0 0 0-4 4"/>
+                  <path d="M12.318 3h2.015C15.253 3 16 3.746 16 4.667v6.666c0 .92-.746 1.667-1.667 1.667h-2.015A5.97 5.97 0 0 1 9 14a5.97 5.97 0 0 1-3.318-1H1.667C.747 13 0 12.254 0 11.333V4.667C0 3.747.746 3 1.667 3H2a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1h.682A5.97 5.97 0 0 1 9 2c1.227 0 2.367.368 3.318 1M2 4.5a.5.5 0 1 0-1 0 .5.5 0 0 0 1 0M14 8A5 5 0 1 0 4 8a5 5 0 0 0 10 0"/>
+                </svg>
+                <p class="experiencia-titulo">Diseño Gráfico</p>
+                <p>Mi trabajo en el área de diseño abarca proyectos los cuales mezclan creatividad, narrativa visual y enfoque experimental. Me he desenvuelto en distintas áreas como: Fotografía artística y documental, Stop motion, Cartelería, Diseño editorial y digital</p>
+                <!--Badges-->
+                <div class="badges-contenedor">
+                    <span class="badge text-bg-primary">Infografía</span>
+                    <span class="badge text-bg-primary">Diseño WEB</span>
+                    <span class="badge text-bg-primary">Fotografía</span>
+                    <span class="badge text-bg-primary">Ilustración</span>
+                </div>
+            </div>
+            <div class="columna col-12 col-md-4 mb-4">
+                <i class="bi bi-file-earmark-text-fill"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-file-earmark-text-fill" viewBox="0 0 16 16">
+                  <path d="M9.293 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.707A1 1 0 0 0 13.707 4L10 .293A1 1 0 0 0 9.293 0M9.5 3.5v-2l3 3h-2a1 1 0 0 1-1-1M4.5 9a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1zM4 10.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5m.5 2.5a.5.5 0 0 1 0-1h4a.5.5 0 0 1 0 1z"/>
+                </svg>
+                <p class="experiencia-titulo">Artículos</p>
+                <p>Volumen Jazz — Diseño Editorial "Proyecto editorial impreso desarrollado para la Expo CYAD 2025 en Futurama. Incluye diseño de portada, maquetación y selección visual de contenidos enfocados en la historia y evolución del jazz. Se trabajó con tipografía, color y composición para transmitir la esencia del género musical de forma contemporánea."</p>
+                <div class="badges-contenedor">
+                    <span class="badge text-bg-primary">Escribir</span>
+                    <span class="badge text-bg-primary">Edición</span>
+                    <span class="badge text-bg-primary">Investigación</span>
+                </div>
+            </div>
+            <div class="columna col-12 col-md-4 mb-4">
+                <i class="bi bi-book"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-book" viewBox="0 0 16 16">
+                  <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783"/>
+                </svg>
+                <p class="experiencia-titulo">Estudios</p>
+                <p>CECyT 6 (IPN) — Técnico Laboratorista Químico.<br>
+                Universidad Latinoamericana (ULA) — 1 año de la Licenciatura en Comunicación.<br>
+                Universidad del Claustro de Sor Juana — Cursos en dibujo y medios.<br>
+                Universidad Autónoma Metropolitana (UAM) — Actualmente cursando el 2º año de la Licenciatura en Diseño de la Comunicación Gráfica.</p>
+                <div class="badges-contenedor">
+                    <span class="badge text-bg-primary">Licenciatura</span>
+                    <span class="badge text-bg-primary">Cursos</span>
+                    <span class="badge text-bg-primary">Talleres</span>
+                    <span class="badge text-bg-primary">Personal</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--Proyectos-->
+<section class="proyectos-recientes seccion-clara d-flex flex-column align-items-center text-center">
+    <h2 class="seccion-titulo texto-negro">Mis proyectos recientes</h2>
+    <h3 class="seccion-descripcion">Estos son algunos de mis últimos proyectos</h3>
+</section>
+<!--Galeria de proyectos-->
+<div class="container text-center proyectos-contenedor">
+    <div class="row justify-content-center">
+        <!--Proyecto 1-->
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="proyectos">
+                <img src="imagenes/Proyecto1.png" alt="Proyecto 1" class="img-fluid mx-auto d-block">
+                <div class="overlay text-center">
+                    <p>Proyecto 1</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="proyectos">
+                <img src="imagenes/Proyecto2.png" alt="Proyecto 2" class="img-fluid mx-auto d-block">
+                <div class="overlay text-center">
+                    <p>Proyecto 2</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="proyectos">
+                <img src="imagenes/Proyecto3.png" alt="Proyecto 3" class="img-fluid mx-auto d-block">
+                <div class="overlay text-center">
+                    <p>Proyecto 3</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="proyectos">
+                <img src="imagenes/Proyecto4.png" alt="Proyecto 4" class="img-fluid mx-auto d-block">
+                <div class="overlay text-center">
+                    <p>Proyecto 4</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="proyectos">
+                <img src="imagenes/Proyecto5.png" alt="Proyecto 5" class="img-fluid mx-auto d-block">
+                <div class="overlay text-center">
+                    <p>Proyecto 5</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="proyectos">
+                <img src="imagenes/Proyecto6.png" alt="Proyecto 6" class="img-fluid mx-auto d-block">
+                <div class="overlay text-center">
+                    <p>Proyecto 6</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--articulos-->
+<section class="articulos justify-content-center text-center">
+    <h2 class="seccion-titulo texto-negro">Artículos</h2>
+    <div class="card mx-auto" style="max-width: 400px;">
+        <div class="card-header">
+            Más recientes
+        </div>
+        <ul class="list-group list-group-flush">
+            <a href="https://www.instagram.com/0ceano_de_estrellas?igsh=a2hrNjhpNmk1eWVj" target="_blank" rel="noopener noreferrer">
+                <li class="list-group-item">Mi instagram de fotografías</li>
+            </a>
+            <a href="https://share.google/TF58DNgYSw41QRKof" target="_blank" rel="noopener noreferrer">
+                <li class="list-group-item">Si te interesa más la Fotografía</li>
+            </a>
+        </ul>
+    </div>
+    <!--Boton más articulos-->
+    <a href="https://www.instagram.com/izhan_go?igsh=MW91cnJ4M3ViOTc4aA==" target="_blank" rel="noopener noreferrer">
+        <button type="button" class="btn btn-info mt-3">
+            Mi cuenta favorita de Fotografía
+            <i class="bi bi-arrow-right-circle-fill"></i>
+        </button>
+    </a>
+</section>
+<!--Sección de testimonios-->
+<section class="testimonios seccion-clara text-center">
+    <h2 class="seccion-titulo">Testimonios</h2>
+    <h3 class="seccion-descripcion">Lo que dicen de mi trabajo</h3>
+    <!--carrusel-->
+    <div id="testimonios-carrusel" class="carousel carousel-dark slide mx-auto" data-bs-ride="carousel" style="max-width: 500px;">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="/imagenes/Proyecto1.png" class="d-block w-100 mx-auto" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="/imagenes/Proyecto2.png" class="d-block w-100 mx-auto" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="/imagenes/Proyecto3.png" class="d-block w-100 mx-auto" alt="...">
+        </div>
+      </div>
+      <!--Controles del carrusel-->
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonios-carrusel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonios-carrusel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">siguiente</span>
+      </button>
+    </div>
+    <div class="container-item active mt-4">
+        <img class="testimonio-imagen rounded-circle mx-auto d-block" src="/imagenes/cliente1.png" alt="cliente">
+        <p class="testimonio-texto">Me encanta su contenido</p>
+        <div class="testimonio-info">
+            <p>Andrea</p>
+            <p>Seguidora de instagram</p>
+        </div>
+    </div>
+</section>
+<!--Contacto-->
+<section class="contacto seccion-oscura">
+    <div class="container">
+        <div class="row text-center justify-content-evenly rectangulo">
+            <div class="col-12 col-md-4 d-flex flex-column justify-content-center align-items-center seccion-titulo">
+                Contactame
+            </div>
+            <div class="col-12 col-md-4 d-flex flex-column justify-content-center align-items-center descripcion">
+                Si quieres saber más de mi trabajo, o si quieres que colaboremos en un proyecto, no dudes en contactarme.
+            </div>
+            <div class="col-12 col-md-4 d-flex flex-column justify-content-center align-items-center seccion-titulo"> 
+                <a href="https://www.instagram.com/0ceano_de_estrellas?igsh=a2hrNjhpNmk1eWVj">
+                    <button type="button">
+                        contacto
+                    </button>    
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<!--footer-->
+<footer class="footer-custom text-center py-4">
+    <div class="container">
+        <div class="mb-3">
+            <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" class="mx-2" title="Pinterest">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/pinterest.svg" alt="Pinterest" width="32" height="32" class="footer-icon">
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="mx-2" title="Instagram">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram" width="32" height="32" class="footer-icon">
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="mx-2" title="LinkedIn">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn" width="32" height="32" class="footer-icon">
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="mx-2" title="Facebook">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook" width="32" height="32" class="footer-icon">
+            </a>
+        </div>
+        <div class="text-dark small">
+            © 2024 Samantha Alonso Flores. Todos los derechos reservados.
+        </div>
+    </div>
+</footer>
+</body>
+</html>
